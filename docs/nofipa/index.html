@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Til nofipa · Oliver Bruhn Lyngaa Wegeberg</title>
+<meta name="description" content="Oliver Bruhn Lyngaa Wegeberg til stillingen som Udvikler (AI-first) hos nofipa: hvad I efterspørger, og hvor I kan se, at jeg har gjort det.">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  .map td:first-child { font-weight: 600; width: 30%; }
+  .map td:last-child { white-space: nowrap; }
+  .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 10px 0 24px; }
+  .why div { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; background: var(--bg-soft); }
+  .why h3 { margin: 0 0 6px; font-size: 17px; }
+  .why p { margin: 0; font-size: 15px; color: #2b3747; }
+  @media (max-width: 760px) { .why { grid-template-columns: 1fr; } .map td:last-child { white-space: normal; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Til nofipa</a>
+    <nav>
+      <a href="#opslaget">Jeres opslag</a>
+      <a href="#hvorfor">Hvorfor nofipa</a>
+      <a href="#mere">Hele casen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <p class="who"><strong>Oliver Bruhn Lyngaa Wegeberg</strong> · Cand.merc. og AI-first udvikler · <a href="https://linkedin.com/in/oliver-bruhn-71607317a">LinkedIn</a></p>
+    <h1>Til nofipa: Udvikler (AI-first)</h1>
+    <p class="lead">I bygger en moderne, digital aktør i en branche, der længe har været konservativ, og AI skal være en del af alt, I bygger. Jeg er cand.merc. og bygger software med AI-kodeagenter. Jeg finder kernen i et forretningsproblem, regner på, om løsningen kan betale sig, og tager den hele vejen. Siden her viser, hvor I kan se det i mit arbejde.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#opslaget">Jeres opslag, mit arbejde</a>
+      <a class="btn" href="../">Hele casen: EmballageProof</a>
+      <a class="btn" href="https://github.com/OliverBruhn-coder/emballageproof-portfolio/tree/main/stregkodekorrektur">Se koden</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="big">2.179</div><p>automatiske testcases, der skal bestå, før version 1 kommer på serveren</p></div>
+      <div class="stat"><div class="big">12 af 14</div><p>indsatte fejl fundet i første blindtest af en version 2-skill, uden en eneste falsk fejlmelding på 6 fejlfri filer</p></div>
+      <div class="stat"><div class="big">37 af 52</div><p>regler, der aldrig havde udløst deres fejlgren. Det fandt min egen revision, og det ændrede metoden</p></div>
+      <div class="stat"><div class="big">17</div><p>egne Claude-skills, heraf fire, der bygger, tester og kildetjekker nye korrektur-skills</p></div>
+    </div>
+  </div>
+</div>
+
+<section id="opslaget">
+  <div class="wrap">
+    <p class="kicker">Jeres opslag, mit arbejde</p>
+    <h2>Det, I efterspørger, og hvor I kan se det</h2>
+    <p>Venstre kolonne er jeres krav, som jeg læser dem. Midten er, hvad jeg har gjort. Højre kolonne fører til stedet i casen.</p>
+    <div class="tablewrap">
+      <table class="map">
+        <tr><th>I efterspørger</th><th>Det har jeg gjort</th><th>Se det</th></tr>
+        <tr>
+          <td>Forretningsproblemer, der starter som en samtale, løst fra første skridt</td>
+          <td>Under mit speciale så jeg i data, at korrektur af emballage binder meget specialisttid hos et designbureau. Det lå uden for specialet, så jeg foreslog selv et system og tog det fra problemanalyse til server.</td>
+          <td><a href="../#problemet">Problemet</a></td>
+        </tr>
+        <tr>
+          <td>Skarp og forretningsorienteret</td>
+          <td>Specialet koblede flere års projekt-, tids- og regnskabsdata og endte i en prisramme, som ledelsen bruger i dag. Jeg starter med, hvad problemet koster, og hvad en løsning ikke må tage fejl af.</td>
+          <td><a href="../#analysen">Analysen</a></td>
+        </tr>
+        <tr>
+          <td>Lader agenter løse hele opgaver og kontrollerer resultatet</td>
+          <td>AI-kodeagenter skriver koden ud fra mine direktiver med acceptkriterier. En rettelse er først færdig, når en frisk agent, der ikke har set facit, har gentestet den.</td>
+          <td><a href="../#arbejdsmetode">Arbejdsmetode</a></td>
+        </tr>
+        <tr>
+          <td>Har ændret arbejdsgang det seneste halve år</td>
+          <td>For et halvt år siden: én agent og ét direktiv pr. opgave. Nu: agenter parallelt og skills, hvor én agent bygger et regelområde ud fra primærkilder, en anden tester uden facit, og en tredje tjekker tal mod kilden.</td>
+          <td><a href="../#version-2">Version 2</a></td>
+        </tr>
+        <tr>
+          <td>Melder problemer tidligt og ejer egne fejl</td>
+          <td>Mange grønne tests betød ikke, at systemet fangede fejl. Min egen revision fandt det, og jeg lavede metoden om: en regel må først give en rød fejl, når den har bestået tre prøver.</td>
+          <td><a href="../#revisionen">Revisionen</a></td>
+        </tr>
+        <tr>
+          <td>Den bedste idé vinder, også når den ikke er ens egen</td>
+          <td>Jeg skrev et TO-BE med 12 moduler og byggede det ikke. Ét regelområde ad gangen som skill var bedre, så jeg skiftede retning og tog principperne med.</td>
+          <td><a href="../#retningsskift">Retningsskift</a></td>
+        </tr>
+        <tr>
+          <td>Gør kolleger uden for IT i stand til at bruge og bygge sikkert</td>
+          <td>Skillsene er skrevet til grafikere: RET, VURDER eller ingen fund, med kilde og måleusikkerhed sagt i almindeligt sprog. Intet kaldes "godkendt", for det ansvar ligger hos mennesket.</td>
+          <td><a href="../#version-2">Demoen</a></td>
+        </tr>
+        <tr>
+          <td>Nysgerrig og prøver nye værktøjer tidligt</td>
+          <td>Claude Code og Codex, egne Claude-skills, parallelle agenter i separate worktrees, Claude API og en lille egen MCP-server. CCAO-F-certificeret af Anthropic og har taget Claude Academys kurser i Claude Code, MCP, subagents og agent skills.</td>
+          <td><a href="../#arbejdsmetode">Arbejdsmetode</a></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="hvorfor">
+  <div class="wrap">
+    <p class="kicker">Hvorfor nofipa</p>
+    <h2>Det job, jeg har haft mest lyst til</h2>
+    <p>Jeres opslag samler alt det, jeg synes er sjovest: en virksomhed i hurtig vækst, forretningsproblemer, der skal løses fra bunden, AI-first udvikling og finans, man kan tage og føle på. Og det sjoveste, jeg ved, er at tage noget, der er lidt gammeldags, og gøre det smartere.</p>
+    <p>Jeg har mødt jer før, til samtalen om junior financial controller i august, hvor størstedelen af stillingen var udvikling. Det var den del, der tændte mig mest, og nu er det hele jobbet. Jeg flytter gerne til København.</p>
+    <div class="why">
+      <div>
+        <h3>Når en vurdering koster penge</h3>
+        <p>Jeres systemer håndterer guldpriser, vurderinger og betalinger. Der er en forkert automatisk vurdering værre end ingen. Derfor siger mit system "kan ikke tjekke" frem for at gætte, og måleusikkerheden afgør status.</p>
+      </div>
+      <div>
+        <h3>Økonomi og udvikling</h3>
+        <p>Med væksten og Sverige kommer nye brands, markeder og problemer. Jeg kan regne på, hvad et problem koster, og om det kan betale sig at bygge, så IT bruger tiden de rigtige steder.</p>
+      </div>
+      <div>
+        <h3>AI med kontrol</h3>
+        <p>Almindelig kode, hvor tal og præcision tæller, og AI, hvor der skal læses og vurderes. Agenterne skriver koden, og jeg står inde for, hvad systemet påstår.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mere">
+  <div class="wrap">
+    <p class="kicker">Hele casen</p>
+    <h2>EmballageProof fra problem til version 2</h2>
+    <p>Hovedsiden viser hele forløbet med beslutninger, diagrammer, demo og kode, også det, der ikke gik som planlagt. Systemet er under løbende udvikling og afprøves i et pilotforløb med konkrete korrekturopgaver hos Cameleon.</p>
+    <div class="buttons">
+      <a class="btn primary" href="../">Se hele casen</a>
+      <a class="btn" href="../pdf/EmballageProof_case_study_DA.pdf">Casen som PDF</a>
+      <a class="btn" href="https://linkedin.com/in/oliver-bruhn-71607317a">LinkedIn</a>
+    </div>
+    <p>Jeg viser gerne min AI-opsætning i en kort demo.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Oliver Bruhn Lyngaa Wegeberg · Vises som arbejdsprøve. Alle rettigheder forbeholdes.</div>
+</footer>
+
+</body>
+</html>
